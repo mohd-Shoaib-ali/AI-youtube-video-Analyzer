@@ -1,0 +1,7 @@
+agno
+groq
+python-dotenv
+youtube-search-python
+requests
+fastapi
+uvicorn
